@@ -3,6 +3,9 @@
 -- d2x common template (appended by pkgindex-build.lua)
 
 package.type = "courses"
+-- config() puts the course into the directory the command was given in, and
+-- installs there what the course's project declares (xlings 2026.12.31.1).
+package.hook_access = {"user"}
 package.xpm = {
     windows = { ["latest"] = { url = package.repo .. ".git" } },
     linux = { ["latest"] = { url = package.repo .. ".git" } },
